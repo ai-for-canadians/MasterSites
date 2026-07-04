@@ -894,6 +894,7 @@ export const ingredients: Ingredient[] = [
     foundIn: ['Creams', 'Lotions', 'Hair care'],
     saferAlternatives: []
   },
+];
 
 export function getIngredientById(id: string): Ingredient | undefined {
   return ingredients.find((ing) => ing.id === id);

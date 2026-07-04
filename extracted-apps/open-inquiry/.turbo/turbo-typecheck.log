@@ -1,0 +1,45 @@
+
+> @infobank/open-inquiry@0.1.0 typecheck /Users/patrickfarrar/Documents/GitHub/MasterSites/infobank/apps/open-inquiry
+> tsc --noEmit
+
+lib/data/substances.ts(1836,5): error TS2741: Property 'notes' is missing in type '{ threshold: string; light: string; common: string; strong: string; heavy: string; units: string; route: string; }' but required in type 'Dosage'.
+lib/data/substances.ts(1854,5): error TS2739: Type '{ threshold: string; units: string; route: string; }' is missing the following properties from type 'Dosage': light, common, strong, heavy, notes
+lib/data/substances.ts(1856,39): error TS2820: Type '"varied"' is not assignable to type 'LegalStatus'. Did you mean '"varies"'?
+lib/data/substances.ts(1872,5): error TS2739: Type '{ threshold: string; units: string; route: string; }' is missing the following properties from type 'Dosage': light, common, strong, heavy, notes
+lib/data/substances.ts(1888,179): error TS2322: Type '"moderate"' is not assignable to type '"common" | "uncommon" | "rare"'.
+lib/data/substances.ts(1890,5): error TS2739: Type '{ threshold: string; light: string; common: string; strong: string; units: string; route: string; }' is missing the following properties from type 'Dosage': heavy, notes
+lib/data/substances.ts(1892,37): error TS2820: Type '"varied"' is not assignable to type 'LegalStatus'. Did you mean '"varies"'?
+lib/data/substances.ts(1906,79): error TS2322: Type '"common (abuse)"' is not assignable to type '"common" | "uncommon" | "rare"'.
+lib/data/substances.ts(1908,5): error TS2739: Type '{ threshold: string; light: string; common: string; units: string; route: string; }' is missing the following properties from type 'Dosage': strong, heavy, notes
+lib/data/substances.ts(1910,37): error TS2322: Type '"legal (unscheduled)"' is not assignable to type 'LegalStatus'.
+lib/data/substances.ts(1926,5): error TS2739: Type '{ threshold: string; common: string; heavy: string; units: string; route: string; }' is missing the following properties from type 'Dosage': light, strong, notes
+lib/data/substances.ts(1939,5): error TS2741: Property 'neutral' is missing in type '{ positive: { name: string; description: string; likelihood: "common"; }[]; negative: { name: string; description: string; likelihood: "common"; }[]; }' but required in type '{ positive: Effect[]; neutral: Effect[]; negative: Effect[]; }'.
+lib/data/substances.ts(1943,5): error TS2739: Type '{ common: string; units: string; route: string; }' is missing the following properties from type 'Dosage': threshold, light, strong, heavy, notes
+lib/data/substances.ts(1945,5): error TS2739: Type '{ notes: string; }' is missing the following properties from type 'LegalStatusInfo': canada, usa, uk
+lib/data/substances.ts(1956,5): error TS2741: Property 'neutral' is missing in type '{ positive: { name: string; description: string; likelihood: "common"; }[]; negative: { name: string; description: string; likelihood: "uncommon"; }[]; }' but required in type '{ positive: Effect[]; neutral: Effect[]; negative: Effect[]; }'.
+lib/data/substances.ts(1960,5): error TS2739: Type '{ common: string; units: string; route: string; }' is missing the following properties from type 'Dosage': threshold, light, strong, heavy, notes
+lib/data/substances.ts(1962,5): error TS2739: Type '{ notes: string; }' is missing the following properties from type 'LegalStatusInfo': canada, usa, uk
+lib/data/substances.ts(1973,5): error TS2741: Property 'neutral' is missing in type '{ positive: { name: string; description: string; likelihood: "common"; }[]; negative: { name: string; description: string; likelihood: "uncommon"; }[]; }' but required in type '{ positive: Effect[]; neutral: Effect[]; negative: Effect[]; }'.
+lib/data/substances.ts(1977,5): error TS2739: Type '{ common: string; units: string; route: string; }' is missing the following properties from type 'Dosage': threshold, light, strong, heavy, notes
+lib/data/substances.ts(1979,5): error TS2739: Type '{ notes: string; }' is missing the following properties from type 'LegalStatusInfo': canada, usa, uk
+lib/data/substances.ts(1990,5): error TS2741: Property 'neutral' is missing in type '{ positive: { name: string; description: string; likelihood: "common"; }[]; negative: { name: string; description: string; likelihood: "uncommon"; }[]; }' but required in type '{ positive: Effect[]; neutral: Effect[]; negative: Effect[]; }'.
+lib/data/substances.ts(1994,5): error TS2739: Type '{ common: string; units: string; route: string; }' is missing the following properties from type 'Dosage': threshold, light, strong, heavy, notes
+lib/data/substances.ts(1996,5): error TS2739: Type '{ notes: string; }' is missing the following properties from type 'LegalStatusInfo': canada, usa, uk
+lib/data/substances.ts(2004,5): error TS2322: Type '"protocol"' is not assignable to type 'SubstanceCategory'.
+lib/data/substances.ts(2007,5): error TS2741: Property 'neutral' is missing in type '{ positive: { name: string; description: string; likelihood: "common"; }[]; negative: { name: string; description: string; likelihood: "common"; }[]; }' but required in type '{ positive: Effect[]; neutral: Effect[]; negative: Effect[]; }'.
+lib/data/substances.ts(2011,5): error TS2739: Type '{ common: string; units: string; route: string; }' is missing the following properties from type 'Dosage': threshold, light, strong, heavy, notes
+lib/data/substances.ts(2013,5): error TS2739: Type '{ notes: string; }' is missing the following properties from type 'LegalStatusInfo': canada, usa, uk
+lib/data/substances.ts(2021,5): error TS2322: Type '"protocol"' is not assignable to type 'SubstanceCategory'.
+lib/data/substances.ts(2024,5): error TS2741: Property 'neutral' is missing in type '{ positive: { name: string; description: string; likelihood: "common"; }[]; negative: { name: string; description: string; likelihood: "common"; }[]; }' but required in type '{ positive: Effect[]; neutral: Effect[]; negative: Effect[]; }'.
+lib/data/substances.ts(2028,5): error TS2739: Type '{ common: string; units: string; route: string; }' is missing the following properties from type 'Dosage': threshold, light, strong, heavy, notes
+lib/data/substances.ts(2030,5): error TS2739: Type '{ notes: string; }' is missing the following properties from type 'LegalStatusInfo': canada, usa, uk
+lib/data/substances.ts(2041,5): error TS2741: Property 'neutral' is missing in type '{ positive: { name: string; description: string; likelihood: "common"; }[]; negative: { name: string; description: string; likelihood: "uncommon"; }[]; }' but required in type '{ positive: Effect[]; neutral: Effect[]; negative: Effect[]; }'.
+lib/data/substances.ts(2045,5): error TS2739: Type '{ common: string; units: string; route: string; }' is missing the following properties from type 'Dosage': threshold, light, strong, heavy, notes
+lib/data/substances.ts(2047,5): error TS2739: Type '{ notes: string; }' is missing the following properties from type 'LegalStatusInfo': canada, usa, uk
+lib/data/substances.ts(2058,5): error TS2741: Property 'neutral' is missing in type '{ positive: { name: string; description: string; likelihood: "common"; }[]; negative: { name: string; description: string; likelihood: "common"; }[]; }' but required in type '{ positive: Effect[]; neutral: Effect[]; negative: Effect[]; }'.
+lib/data/substances.ts(2062,5): error TS2739: Type '{ common: string; units: string; route: string; }' is missing the following properties from type 'Dosage': threshold, light, strong, heavy, notes
+lib/data/substances.ts(2064,5): error TS2739: Type '{ notes: string; }' is missing the following properties from type 'LegalStatusInfo': canada, usa, uk
+lib/data/substances.ts(2075,3): error TS2741: Property 'neutral' is missing in type '{ positive: { name: string; description: string; likelihood: "common"; }[]; negative: { name: string; description: string; likelihood: "uncommon"; }[]; }' but required in type '{ positive: Effect[]; neutral: Effect[]; negative: Effect[]; }'.
+lib/data/substances.ts(2079,3): error TS2739: Type '{ common: string; units: string; route: string; }' is missing the following properties from type 'Dosage': threshold, light, strong, heavy, notes
+lib/data/substances.ts(2081,3): error TS2739: Type '{ notes: string; }' is missing the following properties from type 'LegalStatusInfo': canada, usa, uk
+ ELIFECYCLE  Command failed with exit code 2.

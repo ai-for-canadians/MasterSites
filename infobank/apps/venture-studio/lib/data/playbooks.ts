@@ -67,7 +67,8 @@ export const playbooks: Playbook[] = [
 export const ventures: Venture[] = [
     {
         id: 'v1', playbookId: '1', name: 'Calgary Community Grocery', location: 'Calgary, AB', launcherId: 'user1',
-        status: 'in_progress', currentStep: 4, fundingReceived: 12500, createdAt: '2024-01-15',
+        description: 'A community-owned grocery store bringing fresh, affordable food to Calgary SE.',
+        status: 'in_progress', currentStep: 4, fundingReceived: 12500, totalRaised: 12500, targetRaise: 50000, createdAt: '2024-01-15',
         completedSteps: [
             { stepId: '1', completedAt: '2024-01-20', artifact: 'Market Report: Calgary SE shows 15% qualified food desert status.' },
             { stepId: '2', completedAt: '2024-01-25', artifact: 'Competitor List: 3 Major Chains, 0 local co-ops within 5km.' },
@@ -77,7 +78,8 @@ export const ventures: Venture[] = [
     },
     {
         id: 'v2', playbookId: '2', name: 'Vancouver Tool Library', location: 'Vancouver, BC', launcherId: 'user2',
-        status: 'in_progress', currentStep: 2, fundingReceived: 2500, createdAt: '2024-02-10',
+        description: 'A shared tool lending library for Kitsilano residents and small businesses.',
+        status: 'in_progress', currentStep: 2, fundingReceived: 2500, totalRaised: 2500, targetRaise: 15000, createdAt: '2024-02-10',
         completedSteps: [
             { stepId: '1', completedAt: '2024-02-12', artifact: 'Market Report: High density of renters in Kitsilano needing tools.' }
         ],
@@ -85,7 +87,8 @@ export const ventures: Venture[] = [
     },
     {
         id: 'v3', playbookId: '3', name: 'Toronto Youth Code', location: 'Toronto, ON', launcherId: 'user3',
-        status: 'in_progress', currentStep: 6, fundingReceived: 15000, createdAt: '2023-11-20',
+        description: 'Free coding education for underserved youth in Scarborough and North York.',
+        status: 'in_progress', currentStep: 6, fundingReceived: 15000, totalRaised: 15000, targetRaise: 25000, createdAt: '2023-11-20',
         completedSteps: [
             { stepId: '1', completedAt: '2023-11-25', artifact: 'Market Report: Scarborough/North York focus.' },
             { stepId: '2', completedAt: '2023-12-01', artifact: 'Competitor List: 2 pricey bootcamps in downtown only.' },

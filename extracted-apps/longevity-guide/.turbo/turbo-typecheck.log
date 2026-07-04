@@ -1,0 +1,5 @@
+
+
+> @infobank/longevity-guide@0.1.0 typecheck /Users/patrickfarrar/Documents/GitHub/MasterSites/infobank/apps/longevity-guide
+> tsc --noEmit
+

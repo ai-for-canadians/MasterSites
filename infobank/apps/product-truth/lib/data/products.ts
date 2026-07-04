@@ -1007,7 +1007,7 @@ export const products: Product[] = [
     saferAlternatives: [],
     lastUpdated: '2024-03-01'
   },
-
+];
 
 export function getProductById(id: string): Product | undefined {
   return products.find((prod) => prod.id === id);

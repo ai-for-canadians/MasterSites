@@ -1819,270 +1819,274 @@ export const substances: Substance[] = [
       { title: 'An update on safety and side effects of cannabidiol', url: 'https://doi.org/10.1089/can.2016.0034', type: 'review', year: 2017, authors: 'Iffland & Grotenhermen' },
     ],
   },
-
-  },
-// NEW SUBSTANCES (Added)
-{
-  id: '2cb',
+  // NEW SUBSTANCES - TODO: Complete these entries with full data structure
+  // The following substances need: duration, dangerousInteractions, unsafeInteractions,
+  // cautionInteractions, researchSummary, keyStudies, therapeuticPotential, harmReduction,
+  // testingInfo, evidenceRating, sources, and complete dosage/legalStatus objects
+  // Temporarily commented out until data is complete:
+  /*
+  {
+    id: '2cb',
     name: '2C-B',
-      slug: '2cb',
-        aliases: ['Nexus', 'Bees', 'Venus'],
-          category: 'psychedelic',
-            summary: 'A phenethylamine psychedelic known for its visual effects, tactile enhancement, and manageable headspace.',
-              description: 'Synthesized by Alexander Shulgin in 1974, 2C-B is popular for combining psychedelic visuals with the empathogenic qualities of MDMA, often with less psychological intensity (headspace) than LSD or mushrooms.',
-                effects: {
-    positive: [{ name: 'Visuals', description: 'Colorful, cartoon-like visuals', likelihood: 'common' }, { name: 'Libido', description: 'Enhanced sexual arousal and tactile sensation', likelihood: 'common' }],
+    slug: '2cb',
+    aliases: ['Nexus', 'Bees', 'Venus'],
+    category: 'psychedelic',
+    summary: 'A phenethylamine psychedelic known for its visual effects, tactile enhancement, and manageable headspace.',
+    description: 'Synthesized by Alexander Shulgin in 1974, 2C-B is popular for combining psychedelic visuals with the empathogenic qualities of MDMA, often with less psychological intensity (headspace) than LSD or mushrooms.',
+    effects: {
+      positive: [{ name: 'Visuals', description: 'Colorful, cartoon-like visuals', likelihood: 'common' }, { name: 'Libido', description: 'Enhanced sexual arousal and tactile sensation', likelihood: 'common' }],
       neutral: [{ name: 'Body load', description: 'Energy currents, muscle tension', likelihood: 'common' }],
-        negative: [{ name: 'Nausea', description: 'Common on come-up', likelihood: 'common' }]
+      negative: [{ name: 'Nausea', description: 'Common on come-up', likelihood: 'common' }]
+    },
+    dosage: { threshold: '5mg', light: '10-15mg', common: '15-25mg', strong: '25-40mg', heavy: '45mg+', units: 'mg', route: 'Oral' },
+    safetyProfile: { riskLevel: 'low', physiologicalRisk: 'low', psychologicalRisk: 'low', addictionPotential: 'low', evidenceRating: 'C' },
+    legalStatus: { canada: 'illegal', usa: 'illegal', uk: 'illegal', notes: 'Schedule I/Class A' },
+    lastUpdated: '2025-01-26'
   },
-  dosage: { threshold: '5mg', light: '10-15mg', common: '15-25mg', strong: '25-40mg', heavy: '45mg+', units: 'mg', route: 'Oral' },
-  safetyProfile: { riskLevel: 'low', physiologicalRisk: 'low', psychologicalRisk: 'low', addictionPotential: 'low', evidenceRating: 'C' },
-  legalStatus: { canada: 'illegal', usa: 'illegal', uk: 'illegal', notes: 'Schedule I/Class A' },
-  lastUpdated: '2025-01-26'
-},
 {
-  id: 'salvia',
+    id: 'salvia',
     name: 'Salvia Divinorum',
-      slug: 'salvia',
-        aliases: ['Diviner\'s Sage', 'Sally D', 'Lady Salvia'],
-          category: 'dissociative',
-            summary: 'A potent dissociative plant producing brief but extremely intense visionary states unrelated to serotonergic psychedelics.',
-              description: 'Contains Salvinorin A, a potent Kappa-opioid receptor agonist. Effects are often described as bizarre, dysphoric, or confusing, frequently involving the sensation of becoming objects or merging with surfaces.',
-                effects: {
-    positive: [{ name: 'Unique visions', description: 'Complete reality replacement', likelihood: 'common' }],
+    slug: 'salvia',
+    aliases: ['Diviner\'s Sage', 'Sally D', 'Lady Salvia'],
+    category: 'dissociative',
+    summary: 'A potent dissociative plant producing brief but extremely intense visionary states unrelated to serotonergic psychedelics.',
+    description: 'Contains Salvinorin A, a potent Kappa-opioid receptor agonist. Effects are often described as bizarre, dysphoric, or confusing, frequently involving the sensation of becoming objects or merging with surfaces.',
+    effects: {
+      positive: [{ name: 'Unique visions', description: 'Complete reality replacement', likelihood: 'common' }],
       neutral: [{ name: 'Gravity alteration', description: 'Feeling pulled or folded', likelihood: 'common' }],
-        negative: [{ name: 'Dysphoria', description: 'Fear or unease', likelihood: 'common' }, { name: 'Confusion', description: 'Total amnesia of being human', likelihood: 'common' }]
+      negative: [{ name: 'Dysphoria', description: 'Fear or unease', likelihood: 'common' }, { name: 'Confusion', description: 'Total amnesia of being human', likelihood: 'common' }]
+    },
+    dosage: { threshold: '200mcg (Salvinorin A)', units: 'Extract strength varied', route: 'Smoked/Quidded' },
+    safetyProfile: { riskLevel: 'moderate', physiologicalRisk: 'low', psychologicalRisk: 'high', addictionPotential: 'low', evidenceRating: 'C' },
+    legalStatus: { canada: 'illegal', usa: 'varied', uk: 'illegal', notes: 'Legal in some US states.' },
+    lastUpdated: '2025-01-26'
   },
-  dosage: { threshold: '200mcg (Salvinorin A)', units: 'Extract strength varied', route: 'Smoked/Quidded' },
-  safetyProfile: { riskLevel: 'moderate', physiologicalRisk: 'low', psychologicalRisk: 'high', addictionPotential: 'low', evidenceRating: 'C' },
-  legalStatus: { canada: 'illegal', usa: 'varied', uk: 'illegal', notes: 'Legal in some US states.' },
-  lastUpdated: '2025-01-26'
-},
 {
-  id: 'ibogaine',
+    id: 'ibogaine',
     name: 'Ibogaine',
-      slug: 'ibogaine',
-        aliases: ['Iboga', 'Tabernanthe Iboga'],
-          category: 'psychedelic',
-            summary: 'A powerful psychoactive alkaloid used to treat opioid addiction by interrupting withdrawal symptoms and cravings.',
-              description: 'Derived from the root bark of the African Iboga shrub. Known for an extremely long duration (24-36 hours) and its unique ability to reset opioid tolerance and eliminate withdrawal. Requires cardiac monitoring due to QT prolongation risk.',
-                effects: {
-    positive: [{ name: 'Addiction interruption', description: 'Eliminates opioid withdrawal', likelihood: 'common' }, { name: 'Life review', description: 'Panoramic memory recall', likelihood: 'common' }],
+    slug: 'ibogaine',
+    aliases: ['Iboga', 'Tabernanthe Iboga'],
+    category: 'psychedelic',
+    summary: 'A powerful psychoactive alkaloid used to treat opioid addiction by interrupting withdrawal symptoms and cravings.',
+    description: 'Derived from the root bark of the African Iboga shrub. Known for an extremely long duration (24-36 hours) and its unique ability to reset opioid tolerance and eliminate withdrawal. Requires cardiac monitoring due to QT prolongation risk.',
+    effects: {
+      positive: [{ name: 'Addiction interruption', description: 'Eliminates opioid withdrawal', likelihood: 'common' }, { name: 'Life review', description: 'Panoramic memory recall', likelihood: 'common' }],
       neutral: [{ name: 'Ataxia', description: 'Inability to coordinate movement', likelihood: 'common' }],
-        negative: [{ name: 'Cardiotoxicity', description: 'QT prolongation risk', likelihood: 'uncommon' }]
+      negative: [{ name: 'Cardiotoxicity', description: 'QT prolongation risk', likelihood: 'uncommon' }]
+    },
+    dosage: { threshold: 'Test dose required', units: 'mg/kg', route: 'Oral' },
+    safetyProfile: { riskLevel: 'high', physiologicalRisk: 'high', psychologicalRisk: 'moderate', addictionPotential: 'low', evidenceRating: 'B' },
+    legalStatus: { canada: 'prescription', usa: 'illegal', uk: 'illegal', notes: 'Legal for medical use in Canada via SAP.' },
+    lastUpdated: '2025-01-26'
   },
-  dosage: { threshold: 'Test dose required', units: 'mg/kg', route: 'Oral' },
-  safetyProfile: { riskLevel: 'high', physiologicalRisk: 'high', psychologicalRisk: 'moderate', addictionPotential: 'low', evidenceRating: 'B' },
-  legalStatus: { canada: 'prescription', usa: 'illegal', uk: 'illegal', notes: 'Legal for medical use in Canada via SAP.' },
-  lastUpdated: '2025-01-26'
-},
 {
-  id: 'kratom',
+    id: 'kratom',
     name: 'Kratom',
-      slug: 'kratom',
-        aliases: ['Mitragyna Speciosa'],
-          category: 'depressant',
-            summary: 'A tropical tree leaf with dose-dependent stimulant and opioid-like effects.',
-              description: 'Contains mitragynine. Low doses provide energy and focus; high doses provide sedation and pain relief. Used for pain management and opioid withdrawal tapering.',
-                effects: {
-    positive: [{ name: 'Pain relief', description: 'Opioid receptor agonism', likelihood: 'common' }, { name: 'Mood lift', description: 'Mild euphoria', likelihood: 'common' }],
+    slug: 'kratom',
+    aliases: ['Mitragyna Speciosa'],
+    category: 'depressant',
+    summary: 'A tropical tree leaf with dose-dependent stimulant and opioid-like effects.',
+    description: 'Contains mitragynine. Low doses provide energy and focus; high doses provide sedation and pain relief. Used for pain management and opioid withdrawal tapering.',
+    effects: {
+      positive: [{ name: 'Pain relief', description: 'Opioid receptor agonism', likelihood: 'common' }, { name: 'Mood lift', description: 'Mild euphoria', likelihood: 'common' }],
       neutral: [{ name: 'Constipation', description: 'Opioid side effect', likelihood: 'common' }],
-        negative: [{ name: 'Nausea', description: 'Common with powder ("wobbles")', likelihood: 'common' }, { name: 'Addiction', description: 'Dependency possible with daily use', likelihood: 'moderate' }]
+      negative: [{ name: 'Nausea', description: 'Common with powder ("wobbles")', likelihood: 'common' }, { name: 'Addiction', description: 'Dependency possible with daily use', likelihood: 'moderate' }]
+    },
+    dosage: { threshold: '1g', light: '2-4g', common: '3-5g', strong: '5-8g', units: 'grams dried leaf', route: 'Oral' },
+    safetyProfile: { riskLevel: 'moderate', physiologicalRisk: 'low', psychologicalRisk: 'low', addictionPotential: 'moderate', evidenceRating: 'B' },
+    legalStatus: { canada: 'legal', usa: 'varied', uk: 'illegal', notes: 'Legal in most US states.' },
+    lastUpdated: '2025-01-26'
   },
-  dosage: { threshold: '1g', light: '2-4g', common: '3-5g', strong: '5-8g', units: 'grams dried leaf', route: 'Oral' },
-  safetyProfile: { riskLevel: 'moderate', physiologicalRisk: 'low', psychologicalRisk: 'low', addictionPotential: 'moderate', evidenceRating: 'B' },
-  legalStatus: { canada: 'legal', usa: 'varied', uk: 'illegal', notes: 'Legal in most US states.' },
-  lastUpdated: '2025-01-26'
-},
 {
-  id: 'phenibut',
+    id: 'phenibut',
     name: 'Phenibut',
-      slug: 'phenibut',
-        aliases: ['Noofen'],
-          category: 'depressant',
-            summary: 'A central nervous system depressant and gabapentinoid used for anxiety and sleep.',
-              description: 'Developed in Russia for cosmonauts. Acts on GABA-B receptors. Provides significant anxiety reduction and sociability but carries high addiction risk and severe withdrawal if abused.',
-                effects: {
-    positive: [{ name: 'Anxiety reduction', description: 'Social lubrication', likelihood: 'common' }, { name: 'Sleep', description: 'Deep sleep', likelihood: 'common' }],
+    slug: 'phenibut',
+    aliases: ['Noofen'],
+    category: 'depressant',
+    summary: 'A central nervous system depressant and gabapentinoid used for anxiety and sleep.',
+    description: 'Developed in Russia for cosmonauts. Acts on GABA-B receptors. Provides significant anxiety reduction and sociability but carries high addiction risk and severe withdrawal if abused.',
+    effects: {
+      positive: [{ name: 'Anxiety reduction', description: 'Social lubrication', likelihood: 'common' }, { name: 'Sleep', description: 'Deep sleep', likelihood: 'common' }],
       neutral: [{ name: 'Drowsiness', description: 'At high doses', likelihood: 'common' }],
-        negative: [{ name: 'Withdrawal', description: 'Severe rebound anxiety', likelihood: 'common (abuse)' }]
+      negative: [{ name: 'Withdrawal', description: 'Severe rebound anxiety', likelihood: 'common (abuse)' }]
+    },
+    dosage: { threshold: '250mg', light: '500-750mg', common: '1000-1500mg', units: 'mg', route: 'Oral' },
+    safetyProfile: { riskLevel: 'moderate', physiologicalRisk: 'low', psychologicalRisk: 'moderate', addictionPotential: 'high', evidenceRating: 'B' },
+    legalStatus: { canada: 'legal', usa: 'legal (unscheduled)', uk: 'illegal', notes: 'Sold as nutritional supplement in US.' },
+    lastUpdated: '2025-01-26'
   },
-  dosage: { threshold: '250mg', light: '500-750mg', common: '1000-1500mg', units: 'mg', route: 'Oral' },
-  safetyProfile: { riskLevel: 'moderate', physiologicalRisk: 'low', psychologicalRisk: 'moderate', addictionPotential: 'high', evidenceRating: 'B' },
-  legalStatus: { canada: 'legal', usa: 'legal (unscheduled)', uk: 'illegal', notes: 'Sold as nutritional supplement in US.' },
-  lastUpdated: '2025-01-26'
-},
 {
-  id: 'ghb',
+    id: 'ghb',
     name: 'GHB',
-      slug: 'ghb',
-        aliases: ['G', 'Liquid G', 'Gina'],
-          category: 'depressant',
-            summary: 'A clear liquid depressant naturally occurring in the brain, used recreationally for alcohol-like intoxication and medically for narcolepsy.',
-              description: 'Produces euphoria, disinhibition, and empathy. The dosage curve is extremely steep; a tiny increase can lead to unconsciousness ("G-napping") or dangerous respiratory depression. Mixing with alcohol is fatal.',
-                effects: {
-    positive: [{ name: 'Euphoria', description: 'Alcohol-like without hangover', likelihood: 'common' }, { name: 'Libido', description: 'Strong enhancement', likelihood: 'common' }],
+    slug: 'ghb',
+    aliases: ['G', 'Liquid G', 'Gina'],
+    category: 'depressant',
+    summary: 'A clear liquid depressant naturally occurring in the brain, used recreationally for alcohol-like intoxication and medically for narcolepsy.',
+    description: 'Produces euphoria, disinhibition, and empathy. The dosage curve is extremely steep; a tiny increase can lead to unconsciousness ("G-napping") or dangerous respiratory depression. Mixing with alcohol is fatal.',
+    effects: {
+      positive: [{ name: 'Euphoria', description: 'Alcohol-like without hangover', likelihood: 'common' }, { name: 'Libido', description: 'Strong enhancement', likelihood: 'common' }],
       neutral: [{ name: 'Drowsiness', description: 'Sudden sleep', likelihood: 'common' }],
-        negative: [{ name: 'Unconsciousness', description: 'Dosage sensitive', likelihood: 'common' }, { name: 'Respiratory depression', description: 'Fatal with alcohol', likelihood: 'uncommon' }]
+      negative: [{ name: 'Unconsciousness', description: 'Dosage sensitive', likelihood: 'common' }, { name: 'Respiratory depression', description: 'Fatal with alcohol', likelihood: 'uncommon' }]
+    },
+    dosage: { threshold: '0.5ml', common: '1-2.5ml', heavy: '3ml+', units: 'ml (concentration varies!)', route: 'Oral' },
+    safetyProfile: { riskLevel: 'high', physiologicalRisk: 'high', psychologicalRisk: 'low', addictionPotential: 'moderate', evidenceRating: 'A' },
+    legalStatus: { canada: 'illegal', usa: 'illegal', uk: 'illegal', notes: 'Schedule I/Class C. Xyrem is prescription form.' },
+    lastUpdated: '2025-01-26'
   },
-  dosage: { threshold: '0.5ml', common: '1-2.5ml', heavy: '3ml+', units: 'ml (concentration varies!)', route: 'Oral' },
-  safetyProfile: { riskLevel: 'high', physiologicalRisk: 'high', psychologicalRisk: 'low', addictionPotential: 'moderate', evidenceRating: 'A' },
-  legalStatus: { canada: 'illegal', usa: 'illegal', uk: 'illegal', notes: 'Schedule I/Class C. Xyrem is prescription form.' },
-  lastUpdated: '2025-01-26'
-},
 {
-  id: 'aniracetam',
+    id: 'aniracetam',
     name: 'Aniracetam',
-      slug: 'aniracetam',
-        aliases: ['Draganon'],
-          category: 'nootropic',
-            summary: 'A fat-soluble racetam nootropic known for anxiolytic and creativity-enhancing effects.',
-              description: 'Modulates AMPA receptors. Users report improved verbal fluency, holistic thinking, and reduced anxiety.',
-                effects: {
-    positive: [{ name: 'Verbal fluency', description: 'Easier to find words', likelihood: 'common' }, { name: 'Anxiety relief', description: 'Mild social ease', likelihood: 'common' }],
+    slug: 'aniracetam',
+    aliases: ['Draganon'],
+    category: 'nootropic',
+    summary: 'A fat-soluble racetam nootropic known for anxiolytic and creativity-enhancing effects.',
+    description: 'Modulates AMPA receptors. Users report improved verbal fluency, holistic thinking, and reduced anxiety.',
+    effects: {
+      positive: [{ name: 'Verbal fluency', description: 'Easier to find words', likelihood: 'common' }, { name: 'Anxiety relief', description: 'Mild social ease', likelihood: 'common' }],
       negative: [{ name: 'Brain fog', description: 'Without choline source', likelihood: 'common' }]
+    },
+    dosage: { common: '750mg', units: 'mg', route: 'Oral (with fat)' },
+    safetyProfile: { riskLevel: 'low', physiologicalRisk: 'low', psychologicalRisk: 'low', addictionPotential: 'low', evidenceRating: 'B' },
+    legalStatus: { notes: 'Unregulated in US/Canada.' },
+    lastUpdated: '2025-01-26'
   },
-  dosage: { common: '750mg', units: 'mg', route: 'Oral (with fat)' },
-  safetyProfile: { riskLevel: 'low', physiologicalRisk: 'low', psychologicalRisk: 'low', addictionPotential: 'low', evidenceRating: 'B' },
-  legalStatus: { notes: 'Unregulated in US/Canada.' },
-  lastUpdated: '2025-01-26'
-},
-{
-  id: 'oxiracetam',
+  {
+    id: 'oxiracetam',
     name: 'Oxiracetam',
-      slug: 'oxiracetam',
-        aliases: [],
-          category: 'nootropic',
-            summary: 'A water-soluble racetam stimulant nootropic focused on logic and mathematical thinking.',
-              description: 'More stimulating than piracetam. Popular for coding and analytical tasks.',
-                effects: {
-    positive: [{ name: 'Focus', description: 'Logical processing', likelihood: 'common' }],
+    slug: 'oxiracetam',
+    aliases: [],
+    category: 'nootropic',
+    summary: 'A water-soluble racetam stimulant nootropic focused on logic and mathematical thinking.',
+    description: 'More stimulating than piracetam. Popular for coding and analytical tasks.',
+    effects: {
+      positive: [{ name: 'Focus', description: 'Logical processing', likelihood: 'common' }],
       negative: [{ name: 'Irritability', description: 'Overstimulation', likelihood: 'uncommon' }]
+    },
+    dosage: { common: '800-1500mg', units: 'mg', route: 'Oral' },
+    safetyProfile: { riskLevel: 'low', physiologicalRisk: 'low', psychologicalRisk: 'low', addictionPotential: 'low', evidenceRating: 'B' },
+    legalStatus: { notes: 'Unregulated.' },
+    lastUpdated: '2025-01-26'
   },
-  dosage: { common: '800-1500mg', units: 'mg', route: 'Oral' },
-  safetyProfile: { riskLevel: 'low', physiologicalRisk: 'low', psychologicalRisk: 'low', addictionPotential: 'low', evidenceRating: 'B' },
-  legalStatus: { notes: 'Unregulated.' },
-  lastUpdated: '2025-01-26'
-},
-{
-  id: 'phenylpiracetam',
+  {
+    id: 'phenylpiracetam',
     name: 'Phenylpiracetam',
-      slug: 'phenylpiracetam',
-        aliases: ['Phenotropil'],
-          category: 'nootropic',
-            summary: 'A phenylated analog of piracetam developed for cold resistance and physical stamina.',
-              description: 'Significantly more potent and stimulating than piracetam. Enhances cold tolerance and physical energy. Tolerance develops rapidly.',
-                effects: {
-    positive: [{ name: 'Energy', description: 'Physical stimulation', likelihood: 'common' }, { name: 'Focus', description: 'Mental clarity', likelihood: 'common' }],
+    slug: 'phenylpiracetam',
+    aliases: ['Phenotropil'],
+    category: 'nootropic',
+    summary: 'A phenylated analog of piracetam developed for cold resistance and physical stamina.',
+    description: 'Significantly more potent and stimulating than piracetam. Enhances cold tolerance and physical energy. Tolerance develops rapidly.',
+    effects: {
+      positive: [{ name: 'Energy', description: 'Physical stimulation', likelihood: 'common' }, { name: 'Focus', description: 'Mental clarity', likelihood: 'common' }],
       negative: [{ name: 'Jitters', description: 'Stimulant side effects', likelihood: 'uncommon' }]
+    },
+    dosage: { common: '100-200mg', units: 'mg', route: 'Oral' },
+    safetyProfile: { riskLevel: 'low', physiologicalRisk: 'low', psychologicalRisk: 'low', addictionPotential: 'low', evidenceRating: 'B' },
+    legalStatus: { notes: 'Banned by WADA.' },
+    lastUpdated: '2025-01-26'
   },
-  dosage: { common: '100-200mg', units: 'mg', route: 'Oral' },
-  safetyProfile: { riskLevel: 'low', physiologicalRisk: 'low', psychologicalRisk: 'low', addictionPotential: 'low', evidenceRating: 'B' },
-  legalStatus: { notes: 'Banned by WADA.' },
-  lastUpdated: '2025-01-26'
-},
-{
-  id: 'noopept',
+  {
+    id: 'noopept',
     name: 'Noopept',
-      slug: 'noopept',
-        aliases: ['Omberacetam'],
-          category: 'nootropic',
-            summary: 'A peptide nootropic much more potent than piracetam, increasing NGF and BDNF.',
-              description: 'Russian peptide. Neuroprotective and memory enhancing. Very low dosage required.',
-                effects: {
-    positive: [{ name: 'Clarity', description: 'Visual sharpness', likelihood: 'common' }, { name: 'Memory', description: 'Recall', likelihood: 'common' }],
+    slug: 'noopept',
+    aliases: ['Omberacetam'],
+    category: 'nootropic',
+    summary: 'A peptide nootropic much more potent than piracetam, increasing NGF and BDNF.',
+    description: 'Russian peptide. Neuroprotective and memory enhancing. Very low dosage required.',
+    effects: {
+      positive: [{ name: 'Clarity', description: 'Visual sharpness', likelihood: 'common' }, { name: 'Memory', description: 'Recall', likelihood: 'common' }],
       negative: [{ name: 'Irritability', description: '"Noopept rage"', likelihood: 'uncommon' }]
+    },
+    dosage: { common: '10-30mg', units: 'mg', route: 'Oral/Sublingual' },
+    safetyProfile: { riskLevel: 'low', physiologicalRisk: 'low', psychologicalRisk: 'low', addictionPotential: 'low', evidenceRating: 'B' },
+    legalStatus: { notes: 'Unregulated.' },
+    lastUpdated: '2025-01-26'
   },
-  dosage: { common: '10-30mg', units: 'mg', route: 'Oral/Sublingual' },
-  safetyProfile: { riskLevel: 'low', physiologicalRisk: 'low', psychologicalRisk: 'low', addictionPotential: 'low', evidenceRating: 'B' },
-  legalStatus: { notes: 'Unregulated.' },
-  lastUpdated: '2025-01-26'
-},
-{
-  id: 'microdosing-psilocybin',
+  {
+    id: 'microdosing-psilocybin',
     name: 'Microdosing: Psilocybin',
-      slug: 'microdosing-psilocybin',
-        aliases: ['Stamets Stack', 'Microdose'],
-          category: 'protocol',
-            summary: 'Taking sub-perceptual doses of psilocybin mushrooms to enhance mood and creativity.',
-              description: 'Protocol typically involves taking 0.1-0.3g dried mushrooms on a schedule (e.g., 1 day on, 2 days off) to improve mental health without psychedelic effects.',
-                effects: {
-    positive: [{ name: 'Mood', description: 'Reduced depression', likelihood: 'common' }, { name: 'Flow state', description: 'Focus', likelihood: 'common' }],
+    slug: 'microdosing-psilocybin',
+    aliases: ['Stamets Stack', 'Microdose'],
+    category: 'protocol',
+    summary: 'Taking sub-perceptual doses of psilocybin mushrooms to enhance mood and creativity.',
+    description: 'Protocol typically involves taking 0.1-0.3g dried mushrooms on a schedule (e.g., 1 day on, 2 days off) to improve mental health without psychedelic effects.',
+    effects: {
+      positive: [{ name: 'Mood', description: 'Reduced depression', likelihood: 'common' }, { name: 'Flow state', description: 'Focus', likelihood: 'common' }],
       negative: [{ name: 'Anxiety', description: 'If dose too high', likelihood: 'common' }]
+    },
+    dosage: { common: '0.1-0.3g', units: 'dried mushrooms', route: 'Oral' },
+    safetyProfile: { riskLevel: 'low', physiologicalRisk: 'low', psychologicalRisk: 'low', addictionPotential: 'low', evidenceRating: 'B' },
+    legalStatus: { notes: 'Illegal in most jurisdictions.' },
+    lastUpdated: '2025-01-26'
   },
-  dosage: { common: '0.1-0.3g', units: 'dried mushrooms', route: 'Oral' },
-  safetyProfile: { riskLevel: 'low', physiologicalRisk: 'low', psychologicalRisk: 'low', addictionPotential: 'low', evidenceRating: 'B' },
-  legalStatus: { notes: 'Illegal in most jurisdictions.' },
-  lastUpdated: '2025-01-26'
-},
-{
-  id: 'microdosing-lsd',
+  {
+    id: 'microdosing-lsd',
     name: 'Microdosing: LSD',
-      slug: 'microdosing-lsd',
-        aliases: ['Volumetric Dosing'],
-          category: 'protocol',
-            summary: 'Sub-perceptual LSD dosing for energy and productivity.',
-              description: 'Requires volumetric dosing (dissolving tab in water) for accuracy. 10-15mcg produces coffee-like energy and focus.',
-                effects: {
-    positive: [{ name: 'Energy', description: 'Stimulation', likelihood: 'common' }, { name: 'Focus', description: 'Productivity', likelihood: 'common' }],
+    slug: 'microdosing-lsd',
+    aliases: ['Volumetric Dosing'],
+    category: 'protocol',
+    summary: 'Sub-perceptual LSD dosing for energy and productivity.',
+    description: 'Requires volumetric dosing (dissolving tab in water) for accuracy. 10-15mcg produces coffee-like energy and focus.',
+    effects: {
+      positive: [{ name: 'Energy', description: 'Stimulation', likelihood: 'common' }, { name: 'Focus', description: 'Productivity', likelihood: 'common' }],
       negative: [{ name: 'Insomnia', description: 'Long duration', likelihood: 'common' }]
+    },
+    dosage: { common: '8-15μg', units: 'micrograms', route: 'Oral' },
+    safetyProfile: { riskLevel: 'low', physiologicalRisk: 'low', psychologicalRisk: 'low', addictionPotential: 'low', evidenceRating: 'C' },
+    legalStatus: { notes: 'Illegal.' },
+    lastUpdated: '2025-01-26'
   },
-  dosage: { common: '8-15μg', units: 'micrograms', route: 'Oral' },
-  safetyProfile: { riskLevel: 'low', physiologicalRisk: 'low', psychologicalRisk: 'low', addictionPotential: 'low', evidenceRating: 'C' },
-  legalStatus: { notes: 'Illegal.' },
-  lastUpdated: '2025-01-26'
-},
-{
-  id: 'kava',
+  {
+    id: 'kava',
     name: 'Kava',
-      slug: 'kava',
-        aliases: ['Kavo', 'Piper Methysticum'],
-          category: 'depressant',
-            summary: 'A Polynesian root drink with relaxing, anxiolytic effects similar to alcohol but mental clarity.',
-              description: 'Contains kavalactones ("reverse tolerance" often reported). Traditional social beverage.',
-                effects: {
-    positive: [{ name: 'Relaxation', description: 'Muscle relaxation', likelihood: 'common' }, { name: 'Sociability', description: 'Chattiness', likelihood: 'common' }],
+    slug: 'kava',
+    aliases: ['Kavo', 'Piper Methysticum'],
+    category: 'depressant',
+    summary: 'A Polynesian root drink with relaxing, anxiolytic effects similar to alcohol but mental clarity.',
+    description: 'Contains kavalactones ("reverse tolerance" often reported). Traditional social beverage.',
+    effects: {
+      positive: [{ name: 'Relaxation', description: 'Muscle relaxation', likelihood: 'common' }, { name: 'Sociability', description: 'Chattiness', likelihood: 'common' }],
       negative: [{ name: 'Dermopathy', description: 'Dry skin (heavy use)', likelihood: 'uncommon' }]
+    },
+    dosage: { common: '2-4 tbsp', units: 'root powder', route: 'Oral (brew)' },
+    safetyProfile: { riskLevel: 'low', physiologicalRisk: 'low', psychologicalRisk: 'low', addictionPotential: 'low', evidenceRating: 'B' },
+    legalStatus: { notes: 'Legal.' },
+    lastUpdated: '2025-01-26'
   },
-  dosage: { common: '2-4 tbsp', units: 'root powder', route: 'Oral (brew)' },
-  safetyProfile: { riskLevel: 'low', physiologicalRisk: 'low', psychologicalRisk: 'low', addictionPotential: 'low', evidenceRating: 'B' },
-  legalStatus: { notes: 'Legal.' },
-  lastUpdated: '2025-01-26'
-},
-{
-  id: 'amanita',
+  {
+    id: 'amanita',
     name: 'Amanita Muscaria',
-      slug: 'amanita',
-        aliases: ['Fly Agaric'],
-          category: 'dissociative',
-            summary: 'The iconic red-and-white mushroom. NOT psilocybin. Operates on GABA receptors.',
-              description: 'Contains muscimol (sedative/hallucinogen) and ibotenic acid (toxin, must be decarboxylated). Deliriant-like/dissociative effects.',
-                effects: {
-    positive: [{ name: 'Dreaming', description: 'Lucid dreams', likelihood: 'common' }, { name: 'Sedation', description: 'Sleep aid', likelihood: 'common' }],
+    slug: 'amanita',
+    aliases: ['Fly Agaric'],
+    category: 'dissociative',
+    summary: 'The iconic red-and-white mushroom. NOT psilocybin. Operates on GABA receptors.',
+    description: 'Contains muscimol (sedative/hallucinogen) and ibotenic acid (toxin, must be decarboxylated). Deliriant-like/dissociative effects.',
+    effects: {
+      positive: [{ name: 'Dreaming', description: 'Lucid dreams', likelihood: 'common' }, { name: 'Sedation', description: 'Sleep aid', likelihood: 'common' }],
       negative: [{ name: 'Nausea', description: 'Severe if raw', likelihood: 'common' }]
+    },
+    dosage: { common: '1-5g', units: 'dried caps', route: 'Oral (start low)' },
+    safetyProfile: { riskLevel: 'moderate', physiologicalRisk: 'moderate', psychologicalRisk: 'moderate', addictionPotential: 'low', evidenceRating: 'C' },
+    legalStatus: { notes: 'Legal in most places (unscheduled).' },
+    lastUpdated: '2025-01-26'
   },
-  dosage: { common: '1-5g', units: 'dried caps', route: 'Oral (start low)' },
-  safetyProfile: { riskLevel: 'moderate', physiologicalRisk: 'moderate', psychologicalRisk: 'moderate', addictionPotential: 'low', evidenceRating: 'C' },
-  legalStatus: { notes: 'Legal in most places (unscheduled).' },
-  lastUpdated: '2025-01-26'
-},
 {
   id: 'kanna',
-    name: 'Kanna',
-      slug: 'kanna',
-        aliases: ['Sceletium tortuosum'],
-          category: 'empathogen',
-            summary: 'A South African succulent with mood-lifting and anxiolytic properties.',
-              description: 'Acts as an SRI (Serotonin Reuptake Inhibitor) and PDE4 inhibitor. Traditional mood uplifter.',
-                effects: {
+  name: 'Kanna',
+  slug: 'kanna',
+  aliases: ['Sceletium tortuosum'],
+  category: 'empathogen',
+  summary: 'A South African succulent with mood-lifting and anxiolytic properties.',
+  description: 'Acts as an SRI (Serotonin Reuptake Inhibitor) and PDE4 inhibitor. Traditional mood uplifter.',
+  effects: {
     positive: [{ name: 'Mood', description: 'Euphoria', likelihood: 'common' }, { name: 'Anxiety', description: 'Reduction', likelihood: 'common' }],
-      negative: [{ name: 'Headache', description: 'Mild', likelihood: 'uncommon' }]
+    negative: [{ name: 'Headache', description: 'Mild', likelihood: 'uncommon' }]
   },
   dosage: { common: '50-100mg', units: 'extract', route: 'Sublingual/Oral' },
   safetyProfile: { riskLevel: 'low', physiologicalRisk: 'low', psychologicalRisk: 'low', addictionPotential: 'low', evidenceRating: 'C' },
   legalStatus: { notes: 'Legal.' },
   lastUpdated: '2025-01-26'
 }
+*/
 ];
 
 export function getSubstanceById(id: string): Substance | undefined {

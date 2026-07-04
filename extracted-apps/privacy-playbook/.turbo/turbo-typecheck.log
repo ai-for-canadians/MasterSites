@@ -1,0 +1,5 @@
+
+
+> @infobank/privacy-playbook@0.1.0 typecheck /Users/patrickfarrar/Documents/GitHub/MasterSites/infobank/apps/privacy-playbook
+> tsc --noEmit
+

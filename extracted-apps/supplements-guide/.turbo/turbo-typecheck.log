@@ -1,0 +1,5 @@
+
+
+> @infobank/supplements-guide@0.1.0 typecheck /Users/patrickfarrar/Documents/GitHub/MasterSites/infobank/apps/supplements-guide
+> tsc --noEmit
+
